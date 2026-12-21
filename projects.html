@@ -3,13 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects | Abdulsamad Taiwo</title>
-  <meta name="description" content="Portfolio projects by Abdulsamad Taiwo – DLNZ Store, CLI Tower Management System, and ASCII Art Web." />
+  <title>Projects by Abdulsamad Taiwo — SoloBiz, CaseWatch, Digital Waste, DLNZ Store</title>
+  <meta name="description" content="Projects built by Abdulsamad Taiwo, software developer in Ilorin, Nigeria: SoloBiz business management app, Digital Waste Management platform, CaseWatch civic tech, DLNZ Store e-commerce, CLI Tower System and Atlas OS." />
+  <link rel="canonical" href="https://abdulsamad-taiwo.vercel.app/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Projects by Abdulsamad Taiwo" />
+  <meta property="og:description" content="SoloBiz, Digital Waste Management, CaseWatch, DLNZ Store and more — built in Ilorin, Nigeria." />
+  <meta property="og:url" content="https://abdulsamad-taiwo.vercel.app/projects.html" />
+  <meta property="og:image" content="https://abdulsamad-taiwo.vercel.app/assets/images/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects by Abdulsamad Taiwo" />
+  <meta name="twitter:description" content="SoloBiz, Digital Waste Management, CaseWatch, DLNZ Store and more — built in Ilorin, Nigeria." />
+  <meta name="twitter:image" content="https://abdulsamad-taiwo.vercel.app/assets/images/profile.jpg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body class="story story--page">
 
-  <!-- ===== NAVIGATION ===== -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">AT<span>.</span></a>
@@ -27,20 +36,17 @@
 
   <div class="page-content">
 
-    <!-- ===== PAGE HERO ===== -->
     <section class="page-hero" id="top" data-chapter="Intro" data-shape="cube" data-anchor="0.5" data-alpha="0.6">
       <div class="container">
         <span class="tag page-hero-tag">Portfolio</span>
         <h1>My <span style="color:var(--accent)">Projects</span></h1>
-        <p>Real-world applications and experiments I've built while learning and growing as a developer.</p>
+        <p>Real products and systems I've built for small businesses, communities and everyday Nigerian problems.</p>
       </div>
     </section>
 
-    <!-- ===== PROJECTS SECTION ===== -->
     <section class="section" id="content" data-chapter="Details" data-shape="wave" data-anchor="0.5" data-alpha="0.22">
       <div class="container">
 
-        <!-- Project Filter Buttons -->
         <div class="task-filters" id="projectFilters" style="margin-bottom:40px; justify-content:center;">
           <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
           <button class="filter-btn" data-filter="web" id="filter-web">Web</button>
@@ -50,118 +56,34 @@
 
         <div class="projects-grid" id="projectsGrid">
 
-          <!-- Project 1: DLNZ Store -->
-          <article class="project-card fade-in-on-scroll" data-category="web" id="project-dlnz">
-            <img
-              src="assets/images/dlnz-store.png"
-              alt="DLNZ Store – Clothing Brand E-Commerce Website"
-              class="project-img"
-            />
-            <div class="project-body">
-              <div class="project-tags">
-                <span class="tag">E-Commerce</span>
-                <span class="tag purple">Web</span>
-                <span class="tag">Fashion</span>
-              </div>
-              <h2 class="project-title">DLNZ Store</h2>
-              <p class="project-desc">
-                A full-featured clothing brand e-commerce website built for the DLNZ brand.
-                Features product catalogue browsing, shopping cart functionality, responsive
-                design, and a clean, modern UI optimised for fashion retail. Deployed on Vercel
-                for fast global access.
-              </p>
-              <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
-                <li>Product listing with categories and filtering</li>
-                <li>Responsive mobile-friendly layout</li>
-                <li>Deployed and live on Vercel</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://dlnz-store.vercel.app" target="_blank" rel="noopener" class="project-link" id="dlnz-live-link">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                  Live Demo
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: CLI Tower Management System -->
-          <article class="project-card fade-in-on-scroll" data-category="cli" id="project-tower">
-            <img
-              src="assets/images/tower-system.png"
-              alt="CLI Tower Management System"
-              class="project-img"
-            />
-            <div class="project-body">
-              <div class="project-tags">
-                <span class="tag">CLI</span>
-                <span class="tag purple">Go / C#</span>
-                <span class="tag">Systems</span>
-              </div>
-              <h2 class="project-title">CLI Tower Management System</h2>
-              <p class="project-desc">
-                A command-line application for managing tower infrastructure data.
-                Supports full CRUD operations — create, read, update, and delete tower records —
-                using efficient data structures and clean architecture. Built to demonstrate
-                systems programming concepts.
-              </p>
-              <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
-                <li>Full CRUD tower data management</li>
-                <li>Structured command-line interface</li>
-                <li>Clean systems-level code architecture</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/abdulsamadtaiwo648-dotcom/TowerSystem" target="_blank" rel="noopener" class="project-link" id="tower-github-link">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                  </svg>
-                  GitHub Repo
-                </a>
-                <span class="project-link" style="color:var(--text-muted); cursor:default;">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3" />
-                  </svg>
-                  CLI App
-                </span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: SoloBiz -->
           <article class="project-card fade-in-on-scroll" data-category="web" id="project-solobiz">
-            <img src="assets/images/solobiz.png" alt="SoloBiz – landing page screenshot" class="project-img" />
+            <img src="assets/images/solobiz.png" alt="SoloBiz business management app by Abdulsamad Taiwo" class="project-img" />
             <div class="project-body">
               <div class="project-tags">
                 <span class="tag">Web App</span>
                 <span class="tag purple">Python / Flask</span>
-                <span class="tag">Finance</span>
+                <span class="tag">Business</span>
               </div>
-              <h2 class="project-title">SoloBiz – Smart Finance for Independent Vendors</h2>
+              <h2 class="project-title">SoloBiz — Business Management for Solo Traders</h2>
               <p class="project-desc">
-                A Flask web app that helps independent vendors track expenses, manage inventory,
-                record sales, and run a public storefront. Includes a separate, standalone admin
-                portal with its own login and access controls.
+                My flagship product. SoloBiz helps solo traders and small business owners move
+                from notebooks and guesswork to clear records: sales and part-payments, who owes
+                you, stock with low-stock alerts, expenses and budgets, receipts, cash-flow
+                review, offline use with sync, and a shareable shop link.
               </p>
               <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
-                <li>Expense tracking and sales records</li>
-                <li>Inventory presets with stock decrement</li>
-                <li>Storefront pages and a separate admin portal</li>
+                <li>Who-owes-you tracking and balances</li>
+                <li>Stock, low-stock alerts, expenses and receipts</li>
+                <li>Offline-first, mobile-first, live at solobiz.dev</li>
               </ul>
               <div class="project-links">
-                <a href="https://solobiz.onrender.com" target="_blank" rel="noopener" class="project-link" id="solobiz-live-link">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                  Live Website
-                </a>
+                <a href="https://solobiz.dev" target="_blank" rel="noopener" class="project-link" id="solobiz-live-link">Live Website — solobiz.dev</a>
               </div>
             </div>
           </article>
 
-          <!-- Project 4: Digital Waste Management -->
           <article class="project-card fade-in-on-scroll" data-category="web" id="project-digitalwaste">
-            <img src="assets/images/digital-waste.png" alt="Digital Waste Management Platform – home page screenshot" class="project-img" />
+            <img src="assets/images/digital-waste.png" alt="Digital Waste Management Platform home page" class="project-img" />
             <div class="project-body">
               <div class="project-tags">
                 <span class="tag">Full Stack</span>
@@ -176,22 +98,92 @@
                 IoT sensor readings.
               </p>
               <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
-                <li>Three isolated Go APIs: resident, management and admin</li>
+                <li>Resident reporting, payments and staff workflows</li>
                 <li>IoT bin fill calculation via a Python service</li>
                 <li>Resident mobile app built with Expo and React Native</li>
               </ul>
               <div class="project-links">
-                <a href="https://digital-waste-management.onrender.com" target="_blank" rel="noopener" class="project-link" id="digitalwaste-live-link">
-                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                  Live Website
-                </a>
+                <a href="https://digital-waste-management.onrender.com" target="_blank" rel="noopener" class="project-link" id="digitalwaste-live-link">Live Website</a>
               </div>
             </div>
           </article>
 
-          <!-- Project 5: Atlas OS -->
+          <article class="project-card fade-in-on-scroll" data-category="web" id="project-casewatch">
+            <div class="project-img project-img--placeholder" aria-hidden="true"><span>CaseWatch</span></div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Civic Tech</span>
+                <span class="tag purple">AI</span>
+                <span class="tag">Kwara AI Summit 2.0</span>
+              </div>
+              <h2 class="project-title">CaseWatch — Nigerian Detention Clock</h2>
+              <p class="project-desc">
+                A civic-tech project that explains detention timelines, deadlines, plain-language
+                law and next steps for families, in English, Pidgin, Igbo, Hausa and Yorùbá,
+                with free legal-aid routes. Presented at the Kwara AI Summit 2.0 Hackathon in
+                December 2026. Guidance only — not legal advice.
+              </p>
+              <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
+                <li>Plain-language and Pidgin explanations</li>
+                <li>Five languages, names handled as codes</li>
+                <li>Deadlines, next steps and legal-aid routes</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://casewatchai.vercel.app" target="_blank" rel="noopener" class="project-link" id="casewatch-live-link">Live Website</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card fade-in-on-scroll" data-category="web" id="project-dlnz">
+            <img src="assets/images/dlnz-store.png" alt="DLNZ Store clothing brand e-commerce website" class="project-img" />
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">E-Commerce</span>
+                <span class="tag purple">Web</span>
+                <span class="tag">Fashion</span>
+              </div>
+              <h2 class="project-title">DLNZ Store</h2>
+              <p class="project-desc">
+                A full-featured clothing brand e-commerce website built for the DLNZ brand.
+                Features product catalogue browsing, shopping cart functionality, responsive
+                design, and a clean, modern UI optimised for fashion retail. Deployed on Vercel.
+              </p>
+              <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
+                <li>Product listing with categories and filtering</li>
+                <li>Responsive mobile-friendly layout</li>
+                <li>Deployed and live on Vercel</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://dlnz-store.vercel.app" target="_blank" rel="noopener" class="project-link" id="dlnz-live-link">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card fade-in-on-scroll" data-category="cli" id="project-tower">
+            <img src="assets/images/tower-system.png" alt="CLI Tower Management System" class="project-img" />
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">CLI</span>
+                <span class="tag purple">Go / C#</span>
+                <span class="tag">Systems</span>
+              </div>
+              <h2 class="project-title">CLI Tower Management System</h2>
+              <p class="project-desc">
+                A command-line application for managing tower infrastructure data, with full CRUD
+                operations using efficient data structures and clean architecture.
+              </p>
+              <ul style="color:var(--text-muted); font-size:0.82rem; margin-bottom:16px; padding-left:16px; line-height:1.9;">
+                <li>Full CRUD tower data management</li>
+                <li>Structured command-line interface</li>
+                <li>Clean systems-level code architecture</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/abdulsamadtaiwo648-dotcom/TowerSystem" target="_blank" rel="noopener" class="project-link" id="tower-github-link">GitHub Repo</a>
+                <span class="project-link" style="color:var(--text-muted); cursor:default;">CLI App</span>
+              </div>
+            </div>
+          </article>
+
           <article class="project-card fade-in-on-scroll" data-category="tool" id="project-atlasos">
             <div class="project-img project-img--placeholder" aria-hidden="true"><span>Atlas OS</span></div>
             <div class="project-body">
@@ -211,16 +203,13 @@
                 <li>Planned local and cloud AI support</li>
               </ul>
               <div class="project-links">
-                <span class="project-link" style="color:var(--text-muted); cursor:default;">
-                  Desktop app – no website
-                </span>
+                <span class="project-link" style="color:var(--text-muted); cursor:default;">Desktop app – no website</span>
               </div>
             </div>
           </article>
 
         </div>
 
-        <!-- Coming Soon -->
         <div class="fade-in-on-scroll" style="margin-top:60px; text-align:center; padding:48px; background:var(--bg-card); border:1px dashed var(--border); border-radius:16px;" id="coming-soon-card">
           <div style="font-size:2.5rem; margin-bottom:16px;">🚀</div>
           <h3 style="font-size:1.1rem; margin-bottom:8px; font-weight:700;">More Projects Coming Soon</h3>
@@ -237,18 +226,19 @@
 
   </div>
 
-  <!-- ===== FOOTER ===== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-logo">AT<span>.</span></div>
-      <p class="footer-text">Software Engineering Student @ MIVA Open University</p>
+      <p class="footer-text">Abdulsamad Taiwo — Software Developer &amp; Founder of SoloBiz · Ilorin, Kwara State, Nigeria</p>
       <nav class="footer-nav">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
+        <a href="https://github.com/abdulsamadtaiwo648-dotcom" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://solobiz.dev" target="_blank" rel="noopener">SoloBiz</a>
       </nav>
-      <p class="footer-copy">&copy; 2025 <span>Abdulsamad Taiwo</span>. COS 106 Term Project.</p>
+      <p class="footer-copy">&copy; 2026 <span>Abdulsamad Taiwo</span>. Build useful technology. Solve real problems. Create opportunity.</p>
     </div>
   </footer>
 
@@ -256,28 +246,21 @@
   <script src="js/three-d.js"></script>
   <script src="js/story.js"></script>
   <script>
-    // Project filtering using arrays and functions
-    const filterBtns = document.querySelectorAll('#projectFilters .filter-btn');
-    const projectCards = document.querySelectorAll('#projectsGrid .project-card');
-
-    function filterProjects(category) {
-      projectCards.forEach(function(card) {
-        if (category === 'all' || card.dataset.category === category) {
-          card.style.display = 'flex';
-          card.style.animation = 'fadeInUp 0.4s ease forwards';
-        } else {
-          card.style.display = 'none';
-        }
+    (function initProjectFilters() {
+      var buttons = document.querySelectorAll('#projectFilters .filter-btn');
+      var cards = document.querySelectorAll('#projectsGrid .project-card');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          buttons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          cards.forEach(function (card) {
+            var show = btn.dataset.filter === 'all' || card.dataset.category === btn.dataset.filter;
+            card.style.display = show ? 'flex' : 'none';
+            if (show) card.style.animation = 'fadeInUp 0.4s ease forwards';
+          });
+        });
       });
-    }
-
-    filterBtns.forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        filterBtns.forEach(function(b) { b.classList.remove('active'); });
-        this.classList.add('active');
-        filterProjects(this.dataset.filter);
-      });
-    });
+    })();
   </script>
 </body>
 </html>

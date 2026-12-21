@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulsamad-taiwo.vercel.app/sitemap.xml
