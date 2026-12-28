@@ -1,0 +1,21 @@
+# Local build logs and scratch output
+.logs/
+
+# Backend
+backend/.venv/
+backend/memora.db
+backend/.pytest_cache/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.env
+
+# Mobile: generated native projects and caches are rebuilt from app.json
+mobile/android/
+mobile/ios/
+mobile/.expo/
+mobile/dist/
+mobile/.export-check/
+mobile/node_modules/
+mobile/.env*.local
+mobile/expo-env.d.ts
+mobile/*.tsbuildinfo
